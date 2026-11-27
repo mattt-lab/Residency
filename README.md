@@ -5,8 +5,6 @@ Website for Desert Villa Software LLC, served by GitHub Pages from `main` (custo
 
 - `/` (`index.html`): the company page, with a card per app.
 - `/residency/`: Residency's home, support, privacy policy and terms.
-- `/support.html`, `/privacy.html`, `/terms.html`: redirects to `/residency/...`. App Store Connect
-  and the app still link to these old addresses, so keep them.
 - `/404.html`: page not found.
 - `/_app-template/`: starting pages for the next app (marked noindex).
 
