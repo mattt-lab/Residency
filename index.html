@@ -1,73 +1,112 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<meta name="description" content="Small, private-by-design iPhone apps from Arizona.">
-<title>Desert Villa Software</title>
+<title>Desert Villa Software LLC</title>
+<meta name="description" content="Desert Villa Software LLC is an Arizona company that builds practical software and data services: private-by-design iPhone apps and unclaimed property recovery.">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#0F1B2D">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Desert Villa Software">
-<meta property="og:title" content="Desert Villa Software">
-<meta property="og:description" content="Small, private-by-design iPhone apps from Arizona.">
+<meta property="og:title" content="Desert Villa Software LLC">
+<meta property="og:description" content="Practical software and data services, built in Arizona.">
 <meta property="og:url" content="https://desertvillasoftware.com/">
 <style>
-:root { color-scheme: light dark; --bg:#f7f8fa; --card:#fff; --text:#111827; --muted:#5b6472; --tint:#2f5fd0; --line:#e3e6eb; }
-@media (prefers-color-scheme: dark) { :root { --bg:#0f1b2d; --card:#17263c; --text:#eef2f8; --muted:#a3afc2; --tint:#8fb0ff; --line:#2a3b55; } }
-* { box-sizing: border-box; }
-body { margin:0; background:var(--bg); color:var(--text); font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
-header, main, footer { max-width:720px; margin:0 auto; padding:0 16px; }
-header { padding-top:28px; }
-header .brand { display:inline-flex; align-items:center; gap:10px; font-weight:700; font-size:20px; color:var(--text); text-decoration:none; }
-header .brand img { border-radius:7px; display:block; }
-nav { margin-top:8px; font-size:15px; }
-nav a { color:var(--tint); margin-right:14px; }
-main { padding-bottom:24px; }
-.card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:4px 20px 12px; margin:18px 0; }
-h1 { font-size:30px; line-height:1.2; margin:28px 0 6px; }
-h2 { font-size:20px; margin:22px 0 4px; }
-p, li { margin:8px 0; }
+:root {
+  --bg:#faf8f5; --card:#ffffff; --text:#1f1d1a; --muted:#6b645b; --line:#e7e1d8;
+  --tint:#a4532b; --tint-soft:#f6ebe3;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#161412; --card:#1f1c19; --text:#f2eee9; --muted:#a8a097; --line:#332e29; --tint:#e08a5c; --tint-soft:#2b211b; }
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text);
+  font:17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+.wrap { max-width:880px; margin:0 auto; padding:0 20px; }
+header { padding:22px 0; border-bottom:1px solid var(--line); }
+header .wrap { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+.brand { font-weight:700; color:var(--text); text-decoration:none; letter-spacing:-0.01em; }
+nav a { color:var(--muted); text-decoration:none; margin-left:18px; font-size:15px; }
+nav a:hover { color:var(--tint); }
+.hero { padding:64px 0 40px; }
+.hero h1 { font-size:clamp(30px, 5vw, 44px); line-height:1.15; margin:0 0 14px; letter-spacing:-0.02em; }
+.hero p { color:var(--muted); font-size:19px; max-width:640px; margin:0; }
+h2 { font-size:22px; margin:0 0 16px; letter-spacing:-0.01em; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:18px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px; display:flex; flex-direction:column; }
+.card .kicker { font-size:13px; font-weight:600; text-transform:uppercase; letter-spacing:0.06em; color:var(--tint); margin-bottom:8px; }
+.card h3 { margin:0 0 8px; font-size:20px; }
+.card p { margin:0 0 18px; color:var(--muted); flex:1; }
+.card a.btn { align-self:flex-start; background:var(--tint-soft); color:var(--tint); text-decoration:none; font-weight:600; padding:9px 16px; border-radius:10px; font-size:15px; }
+.card a.btn:hover { filter:brightness(0.97); }
+.appline { display:flex; gap:12px; align-items:center; margin-bottom:8px; }
+.appline img { border-radius:9px; }
+section { padding:28px 0; }
+.about p { max-width:680px; color:var(--muted); margin:0 0 12px; }
+.contact { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px; }
+.contact p { margin:4px 0; }
 a { color:var(--tint); }
-.muted { color:var(--muted); font-size:15px; }
-footer { padding-bottom:40px; color:var(--muted); font-size:14px; }
-
-.app { display:flex; gap:16px; align-items:flex-start; padding:16px 0 8px; }
-.app img { border-radius:14px; flex:none; }
-.app h2 { margin-top:0; }
-.links a { margin-right:14px; }
+footer { padding:36px 0 48px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); margin-top:28px; }
+footer p { margin:4px 0; }
 </style>
 </head>
 <body>
 <header>
-<a class="brand" href="/">Desert Villa Software</a>
+  <div class="wrap">
+    <a class="brand" href="/">Desert Villa Software</a>
+    <nav><a href="/residency/">Apps</a><a href="/recovery/">Property Recovery</a><a href="#contact">Contact</a></nav>
+  </div>
 </header>
-<main>
 
-<h1>Desert Villa Software</h1>
-<p class="muted">Small, private-by-design iPhone apps from Arizona.</p>
+<main class="wrap">
+  <div class="hero">
+    <h1>Practical software and data services, built in Arizona.</h1>
+    <p>Desert Villa Software LLC builds small, careful tools that use modern software and AI to solve everyday problems, from tracking where you spend your days to helping people recover money that is already theirs.</p>
+  </div>
 
-<h2>Apps</h2>
-<div class="card">
-<div class="app">
-<img src="/apple-touch-icon.png" alt="" width="64" height="64">
-<div>
-<h2><a href="/residency/">Residency: State Day Tracker</a></h2>
-<p>Counts the days you spend in each US state or country, for residency and 183-day rules, and keeps the record on your iPhone.</p>
-<p class="links"><a href="/residency/">Learn more</a><!-- TODO: add the App Store link once Residency is live, e.g. <a href="https://apps.apple.com/app/id6822557511">App Store</a> --></p>
-</div>
-</div>
-</div>
+  <section>
+    <h2>What we do</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="kicker">Apps</div>
+        <div class="appline">
+          <img src="/apple-touch-icon.png" alt="" width="40" height="40">
+          <h3>Residency: State Day Tracker</h3>
+        </div>
+        <p>An iPhone app that counts the days you spend in each state or country, for anyone who lives in more than one place. Private by design: your data stays on your device.</p>
+        <a class="btn" href="/residency/">About Residency</a><!-- TODO: add the App Store link once Residency is live, e.g. https://apps.apple.com/app/id6822557511 -->
+      </div>
+      <div class="card">
+        <div class="kicker">Services</div>
+        <h3>Unclaimed Property Recovery</h3>
+        <p>We find money that state unclaimed property programs are holding for people and businesses, and handle the claim for a fee agreed in writing. No upfront cost.</p>
+        <a class="btn" href="/recovery/">How recovery works</a>
+      </div>
+    </div>
+  </section>
 
-<h2>Contact</h2>
-<p><a href="mailto:support@desertvillasoftware.com">support@desertvillasoftware.com</a></p>
+  <section class="about">
+    <h2>About us</h2>
+    <p>Desert Villa Software LLC is a small Arizona limited liability company. We keep our products simple, our pricing clear and our use of personal information to the minimum the work requires.</p>
+  </section>
 
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <p><strong>Desert Villa Software LLC</strong></p>
+      <p>4539 N 22nd St, Ste N, Phoenix, AZ 85016</p>
+      <p>Email: <a href="mailto:support@desertvillasoftware.com">support@desertvillasoftware.com</a></p>
+    </div>
+  </section>
 </main>
+
 <footer>
-<p>&copy; 2026 Desert Villa Software LLC, an Arizona company.</p>
+  <div class="wrap">
+    <p>&copy; 2026 Desert Villa Software LLC, an Arizona limited liability company.</p>
+    <p><a href="/residency/privacy.html">Residency privacy</a> &middot; <a href="/residency/terms.html">Residency terms</a> &middot; <a href="/recovery/#privacy">Recovery privacy</a></p>
+  </div>
 </footer>
 </body>
 </html>

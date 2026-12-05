@@ -3,7 +3,8 @@
 Website for Desert Villa Software LLC, served by GitHub Pages from `main` (custom domain in `CNAME`;
 `.nojekyll` serves every folder as is, including ones starting with `_`).
 
-- `/` (`index.html`): the company page, with a card per app.
+- `/` (`index.html`): the company landing page, with cards for Apps and Unclaimed Property Recovery.
+- `/recovery/`: the unclaimed property recovery service page.
 - `/residency/`: Residency's home, support, privacy policy and terms.
 - `/404.html`: page not found.
 - `/_app-template/`: starting pages for the next app (marked noindex).
