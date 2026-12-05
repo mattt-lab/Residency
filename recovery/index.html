@@ -11,10 +11,10 @@
 <style>
 :root {
   --bg:#faf8f5; --card:#ffffff; --text:#1f1d1a; --muted:#6b645b; --line:#e7e1d8;
-  --tint:#a4532b; --tint-soft:#f6ebe3; --note:#fff8e6; --note-line:#f0dca8;
+  --tint:#a4532b; --tint-soft:#f6ebe3;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg:#161412; --card:#1f1c19; --text:#f2eee9; --muted:#a8a097; --line:#332e29; --tint:#e08a5c; --tint-soft:#2b211b; --note:#2a2416; --note-line:#4a3f22; }
+  :root { --bg:#161412; --card:#1f1c19; --text:#f2eee9; --muted:#a8a097; --line:#332e29; --tint:#e08a5c; --tint-soft:#2b211b; }
 }
 * { box-sizing:border-box; }
 body { margin:0; background:var(--bg); color:var(--text);
@@ -33,8 +33,6 @@ h2 { font-size:22px; margin:0 0 12px; letter-spacing:-0.01em; }
 p { margin:0 0 12px; }
 .muted { color:var(--muted); }
 .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 24px; }
-.free { background:var(--note); border:1px solid var(--note-line); border-radius:16px; padding:20px 24px; }
-.free h2 { margin-bottom:8px; }
 ol.steps { list-style:none; padding:0; margin:0; counter-reset:step; display:grid; gap:12px; }
 ol.steps li { counter-increment:step; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px 16px 62px; position:relative; }
 ol.steps li::before { content:counter(step); position:absolute; left:18px; top:15px; width:30px; height:30px; border-radius:50%; background:var(--tint-soft); color:var(--tint); font-weight:700; display:flex; align-items:center; justify-content:center; font-size:15px; }
@@ -45,7 +43,6 @@ details { background:var(--card); border:1px solid var(--line); border-radius:12
 summary { font-weight:600; cursor:pointer; }
 details p { margin:10px 0 0; color:var(--muted); }
 a { color:var(--tint); }
-.btn { display:inline-block; background:var(--tint); color:#fff; text-decoration:none; font-weight:600; padding:11px 18px; border-radius:10px; }
 footer { padding:36px 0 48px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); margin-top:28px; }
 footer p { margin:4px 0; }
 </style>
